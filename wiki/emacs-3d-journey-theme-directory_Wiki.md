@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-journey-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D journey theme directory
 
 ## Component contract
 
