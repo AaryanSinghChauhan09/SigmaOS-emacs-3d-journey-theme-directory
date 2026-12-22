@@ -4,7 +4,7 @@ Emacs 3D journey theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-journey-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
