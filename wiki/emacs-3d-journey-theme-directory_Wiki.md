@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-journey-theme-directory Component Wiki
 
-Emacs 3D journey theme directory
+Emacs 3D journey theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 

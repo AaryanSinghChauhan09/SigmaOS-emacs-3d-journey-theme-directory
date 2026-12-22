@@ -3,7 +3,7 @@ name = "SigmaOS-emacs-3d-journey-theme-directory"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Emacs 3D journey theme directory"
+description = "Emacs 3D journey theme directory — asset-registry scaffold; theme content implementation pending"
 upstream = []
 
 [contract]
